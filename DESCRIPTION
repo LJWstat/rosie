@@ -14,4 +14,6 @@ Encoding: UTF-8
 Imports: Rcpp (>= 1.1.0)
 LinkingTo: Rcpp
 RoxygenNote: 7.3.3
-Rcpp::compileAttributes()
+Rcpp: :compileAttributes()
+URL: https://github.com/LJWstat/rosie
+BugReports: https://github.com/LJWstat/rosie/issues
